@@ -1,0 +1,97 @@
+END USER LICENSE AGREEMENT
+Promtelia - Free Edition
+Last updated: October 18, 2026
+
+Please read this agreement before installing or using Promtelia (the
+"Software"). This agreement is between you and the copyright holder of
+Promtelia (the "Licensor"). By installing or using the Software, you accept
+these terms. If you do not agree, do not install or use the Software.
+
+1. Free license
+
+The Licensor grants you a non-exclusive, worldwide, royalty-free license to
+install and use the Free Edition supplied with this agreement on any number
+of your devices, for personal, educational, professional, and commercial use.
+You may make backup copies. No purchase, subscription, or activation is
+required for this Free Edition. Subject to compliance with this agreement,
+the license for the version you received has no time limit.
+
+2. Ownership and closed source
+
+The Software is licensed, not sold. The Licensor and the respective third-party
+owners retain their intellectual property rights. The Licensor's application
+code is proprietary; this agreement does not grant access to that source code
+or permission to distribute modified versions of that code.
+
+Except where applicable law or a third-party license permits otherwise, you
+may not modify, decompile, disassemble, reverse engineer, rent, sell, or
+sublicense the proprietary Software, or remove ownership or license notices.
+You must not misrepresent the origin of the Software or use it unlawfully.
+
+3. Redistribution
+
+You may share exact, unmodified copies of the official Free Edition installer
+without charging for the Software, provided that this agreement and all
+third-party notices and accompanying license files are preserved. You may not
+add advertising or unwanted software, repackage it as your own product, or
+claim endorsement by the Licensor. Other redistribution requires permission.
+These conditions do not restrict rights granted by third-party licenses.
+
+4. Future versions and PRO edition
+
+The Licensor may offer a separate paid PRO edition, paid features, services,
+support, or future versions under different terms. This free license does not
+entitle you to those products, features, services, support, or updates.
+Any PRO purchase or subscription requires separate agreement to the terms
+presented for that product. Installing this Free Edition creates no payment
+obligation and does not enroll you in a subscription. A later PRO release or
+change of terms does not retroactively charge for, or cancel the free license
+for, the version supplied with this agreement.
+
+5. Third-party notices
+
+The Software includes third-party components licensed under their own terms.
+See THIRD_PARTY_NOTICES.md and the licenses directory installed beside the
+application for attributions, license texts, and exact source-code locations.
+Those terms govern the corresponding components and prevail over conflicting
+terms of this agreement for those components. In particular, nothing here
+limits rights in MPL-covered source code or other rights granted by an
+applicable third-party license. Different proprietary terms, if any, are
+offered by the Licensor alone, not by the original developers or contributors.
+The presence of these components does not make the Licensor's own application
+code open source.
+
+6. Your documents and backups
+
+You retain your rights to your documents, prompts, attachments, and databases.
+You are responsible for having the rights to the content you use and for
+keeping suitable backups. The Licensor does not acquire ownership of your
+content under this agreement.
+
+7. Updates and support
+
+The Licensor may provide updates or support at its discretion. This agreement
+does not promise any particular feature, compatibility, update, or support
+period. Separate terms may apply to later releases; you may decline them and
+continue using the version licensed here, subject to this agreement.
+
+8. Disclaimer and liability
+
+TO THE EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS PROVIDED "AS IS"
+WITHOUT WARRANTIES OF ANY KIND, INCLUDING MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE, OR UNINTERRUPTED OR ERROR-FREE OPERATION. TO THE SAME
+EXTENT, THE LICENSOR IS NOT LIABLE FOR INDIRECT, INCIDENTAL, SPECIAL, OR
+CONSEQUENTIAL DAMAGES, LOST PROFITS, OR LOSS OF DATA ARISING FROM ITS USE.
+Nothing in this agreement excludes liability or statutory rights that cannot
+lawfully be excluded or limited.
+
+9. Termination and general terms
+
+You may end this agreement by stopping use and deleting the Software. The
+Licensor may terminate your license for a material breach of these terms.
+Termination does not affect independent rights under third-party licenses or
+your ownership of your content. If a term is unenforceable, the remaining
+terms continue to apply to the extent allowed by law. This agreement governs
+the Free Edition supplied with it unless a separate written agreement with
+the Licensor provides otherwise. The English text is the original; a
+translation assists understanding, subject to mandatory applicable law.
