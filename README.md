@@ -1,4 +1,4 @@
-# Promtelia
+# <img src="promtelia-icon.png" alt="" width="40" height="40" align="middle"> Promtelia
 
 Promtelia is a native Windows Markdown editor and a local library for reusable prompts, rules, skills, and project context.
 
