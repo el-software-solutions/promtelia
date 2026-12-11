@@ -6,13 +6,13 @@ skills and project context. Library documents and their images are stored in a
 
 ## Start a library
 
-1. Choose **File → Create library…** and select a location for your `.prmtdb` file.
-2. Choose **Library → New Folder** to create a folder immediately as **New Folder**.
-3. Select that folder and choose **Library → New Prompt**. An empty **New Prompt**
-   opens in the editor. Existing names in the same folder get a numeric suffix,
-   such as **New Prompt (1)**. New items appear in the **All** sidebar view.
-4. Use **Properties…** (Alt+Enter) to change its name, role, tags, comment or icon.
-   Folder properties offer eight folder colors.
+1. On the welcome screen, choose **Create library…** and select a location for
+   your `.prmtdb` file. Choose **Open library…** if you already have a library.
+2. Choose **Library → New Prompt** to create a prompt at the library root.
+   To organize prompts in a folder, choose **Library → New Folder** and select
+   the folder before creating the prompt. New items appear in **All**.
+3. Use **Properties…** (Alt+Enter) to change an item's name, role, tags, comment
+   or icon. Folder properties offer eight folder colors.
 
 Use **File → Open library…** to reopen an existing library. Older `.sqlite`
 libraries remain supported. Back up the library with **File → Back up library…**.
@@ -25,32 +25,46 @@ document and several task prompts.
 
 1. Create a document for your shared instructions. In **Properties…**, change
    **Document role** from **Prompt** to **Rule**, **Skill** or **Context**.
-   A role makes the document available for linking; it does not add it automatically.
+   The role makes the document available in the link picker.
    Changing the role selects its default icon immediately. You can choose another
    icon afterwards; Cancel discards both changes.
-2. Select the project folder in the tree. Open **Library → Linked rules and context…**.
-   Select a reusable document in the dropdown and click **Add**. Repeat as needed.
-3. Use **Move up / Move down** to set the order. A checked link is enabled.
-   Links on a folder apply to prompts in that folder. Select each link and enable
-   **Include this block in subfolders** if nested folders should inherit it too.
-4. Save the links. Open a task prompt and choose **Document → Preview assembled Markdown**.
-   The result contains the enabled linked documents in order, followed by the prompt.
-5. Review **Sources in assembly order** to see the role and origin of each link.
-   **Linked rules and context…** in the preview edits the active prompt's links;
-   to edit shared project links, select the project folder in the main tree.
-6. Click **Copy all**, or use **Document → Assemble and copy** (Ctrl+Shift+F9),
-   and paste the result into your AI tool.
+2. Select the project folder and open **Properties… → Rules and Context**.
+   **Library → Linked rules and context…** opens the same tab for the selected item.
+   Click a number in the library tree's **Rules and Context** column to open
+   this tab for that row. The badge counts enabled rules, skills, and context
+   after inheritance and exclusions. Counts above 99 are shown as **99+**.
+   Hover over the badge to see the exact count.
+   The picker shows blocks from this folder first, then from parent folders
+   starting with the closest, followed by the rest of the library. Search by
+   name or folder path, then select a block and click **Add**.
+3. Use **Move up** and **Move down** to order links assigned here. Folder links
+   apply to prompts in that folder. Check **Include this block in subfolders**
+   to pass a link to descendants. Inherited rows show the source folder.
+   Use **Open folder** to go to its **Rules and Context** tab.
+   In a subfolder, select an inherited link and choose **Remove link** or
+   **Exclude**. This creates a local exclusion for that folder and its
+   subfolders. Clear **Include this block in subfolders** to scope the
+   exclusion to prompts in this folder. Select **Restore inherited** to use
+   the parent assignment again. Click **Save** to apply the change.
+4. Open a task prompt's **Rules and Context** tab to see the effective assembly order.
+   You can add task-specific links, **Exclude** an inherited block for this prompt
+   or **Restore inherited** to use the folder assignment again. The closest
+   assignment determines the block's position and state. Each block appears once.
+5. Click **Preview assembly** to review and copy the result with your current
+   link edits. **Save** commits the links and the **General** fields together.
+   **Document → Preview assembled Markdown** opens the assembly with saved links.
+   Its **Linked rules and context…** button opens the active prompt's properties.
+6. In **Sources in assembly order**, double-click a row or select it and press
+   **Enter** to open that document. Click **Copy all**, or use **Document →
+   Assemble and copy** (Ctrl+Shift+F9) to copy the assembly directly.
 
-For an exception on one task, select that prompt in the tree and open its links.
-You can add task-specific context or select an effective inherited block and use
-**Exclude selected block**. A closer folder or document assignment overrides an
-inherited occurrence of the same document. Blocks are included once. Links are
-not expanded recursively through other linked documents.
+Open **Where Used** in a rule, skill or context document's properties to find
+folders that link it directly and prompts that include it after inheritance and
+exclusions. **Open** goes to the selected folder's links or to the prompt's tab.
 
-Assembly uses the current text from open source tabs, including unsaved edits.
-It does not modify or save the source documents. Preview is read-only. **Wrap text**
-changes only the display; **Copy all** copies the original assembled Markdown.
-Promtelia prepares prompts locally; it does not send them to an AI service.
+Assembly reads the current text of open documents, including unsaved edits.
+It combines the enabled linked documents with the active prompt at the end.
+**Wrap text** adjusts the display. **Copy all** copies the exact assembled Markdown.
 
 ## Open, save and close documents
 
@@ -64,6 +78,8 @@ Promtelia prepares prompts locally; it does not send them to an AI service.
   keeps the current editor active and preserves text and Undo.
   Click the pin again or press **Ctrl+P** to unpin the tab; the animation
   runs back to the angled pin. Pin and Close highlight when you hover over them.
+  Drag a tab by its title and release it at the insertion mark to reorder it.
+  Pinned library documents reopen in the saved tab order.
   Right-click a tab for **Pin/Unpin**, **Close tab**, **Close other tabs**,
   **Close tabs to the right** or **Close all tabs**. The menu operates on the
   clicked tab without switching documents. **Shift+F10** on the tab bar opens
@@ -74,9 +90,11 @@ Promtelia prepares prompts locally; it does not send them to an AI service.
 - Close a tab with its close button or **Ctrl+W**. The last closed tab leaves an
   **Untitled** draft. Closing an edited draft or external file offers save choices.
 - A new draft saves into the currently selected folder, or beside the selected
-  document. With no selection, its last remembered folder is used.
-- Right-click the tree header to show or hide columns. Favorite and Completed
-  stay at the end with fixed widths; enabled Tags and Comment appear before them.
+  document. With no selection, it uses its last remembered folder or the library root.
+- Right-click the tree header to show or hide columns. Rules and Context,
+  Favorite and Completed have equal fixed widths and stay at the end.
+  To hide or show Rules and Context, use the tree's context menu or
+  **View → Settings… → Appearance**.
 - **Document → Document history…** lists saved library revisions. Restoring a
   revision is undoable and creates a new revision when saved.
 
@@ -90,8 +108,13 @@ The first Save offers **Save to file** or **Save into Library**. After choosing
 Save to file, Ctrl+S writes that file directly. **File → Save into Library…** adds
 the current text and local attachments to your library while leaving the original
 file unchanged. Choose **Save into Library** in the first Ctrl+S dialog to do
-the same. The document goes into the selected library folder, or beside the
-selected document, and is revealed in **All** after a successful save.
+the same. Choose or create a library when prompted. The document goes into the
+selected folder, beside the selected document, or into the library root when
+no folder is available. After saving, find the new document in **All**.
+Links to other Markdown documents, links outside the source folder and links
+to missing files keep their destinations and anchors in the saved text.
+Relative navigation uses the open external file's folder. If a save fails,
+hover over the tab to read the full error.
 **Save As…** (Ctrl+Shift+S) chooses a different file target.
 
 When Promtelia can match your edits to the saved Markdown, Ctrl+S updates those
@@ -114,6 +137,9 @@ Click the **View Source** icon at the right end of the status bar, use **View �
 source**, or press **Ctrl+U** to edit the Markdown for the current tab. The icon
 turns green when the pane is open. Drag the divider to resize the pane below
 the visual editor. Markdown and supported fenced code are highlighted.
+When you open another document, the open pane follows that document.
+The left margin shows physical source line numbers. Wrapped continuations
+keep the number of the original line.
 Move the caret or select text in either pane to see the corresponding position
 in the other. The inactive pane shows a dimmed caret. Source-only delimiters
 map to nearby visible text. Changes appear in both panes as you type. Click
@@ -230,7 +256,8 @@ whether it starts expanded. Click a summary to expand or collapse it. With
 the caret on the section, **Ctrl+Space** also toggles it. The `open` attribute
 records the initial state.
 
-Click the pencil in the header to edit content directly in place.
+Click the pencil in the header to edit content directly in place. The editor
+expands across the document area and down toward its bottom edge.
 The formatting toolbar works inside that editor. The section header shows
 icons for applying changes, discarding the draft and closing the editor.
 Applying or closing commits the body as one undoable edit. Use **View Source**
@@ -356,6 +383,9 @@ a relative path on the same drive. Use **Image…** on the toolbar or editor men
 to see the path and loaded dimensions, or set the display width. Set width to
 zero for automatic sizing with standard Markdown image syntax. A custom width
 uses the HTML img width attribute and keeps the original file intact.
+Images referenced by an HTTP or HTTPS URL load in the background. Promtelia
+can reuse previously downloaded images from its temporary cache for up to
+24 hours. The Markdown keeps the original URL.
 
 ## Extended Markdown
 
@@ -414,6 +444,7 @@ their relative order, and a selected folder moves with all its contents.
 With focus in the tree, use **Ctrl+C**, **Ctrl+X** or the context menu.
 Select a destination folder and press **Ctrl+V**. A document row pastes into
 its parent folder. With no focused row, Paste uses the library root.
+Renaming, pasting and moving items in **All** keep the current place in the tree.
 Copy uses the last saved text and gives copies their own identities and
 history. Cut moves the originals when you paste. Copying and moving work
 within the current library.
@@ -432,11 +463,12 @@ open document properties. Click the spelling indicator to toggle checking;
 right-click it to change the installed Windows dictionary. Right-click Zoom for
 presets or a custom percentage. Ctrl+mouse wheel also changes editor zoom.
 
-Minimize hides Promtelia in the Windows system tray while documents stay open.
-Click the tray icon to restore the window. Right-click it and choose **Exit** to
-quit. Closing the window asks whether to **Minimize to tray**, **Exit** or
-**Cancel**. Change these defaults in **View → Settings… → System tray**.
-Enable **Start Promtelia when I sign in to Windows** on the same page
+Minimize sends Promtelia to the Windows taskbar. The window's close button
+moves Promtelia to the system tray while documents stay open. Click the tray
+icon to restore the window. To quit, choose **File → Exit** or right-click the
+tray icon and choose **Exit**.
+Under **View → Settings… → System tray**, enable
+**Start Promtelia when I sign in to Windows**
 and click **Save** to start Promtelia at sign-in for your Windows account.
 
 ## Essential shortcuts
