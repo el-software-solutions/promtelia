@@ -4,7 +4,7 @@ Promtelia is a native Windows Markdown editor and a local library for reusable p
 
 [Download Promtelia 1.2.0.10 for Windows x64](https://github.com/el-software-solutions/promtelia/releases/download/v1.2.0.10/Promtelia-1.2.0.10-Win64-Setup.exe) · [Release notes and checksums](https://github.com/el-software-solutions/promtelia/releases/tag/v1.2.0.10) · [Website](https://promtelia.com/) · [User guide](Help_En.md)
 
-![Promtelia 1.2.0.10 visual Markdown editor and local document tree](screenshots/1.2.0.10/markdown-editor_dark.webp)
+![Promtelia 1.2.0.10 visual Markdown editor and local document tree](screenshots/1.2.0.10/markdown-editor_dark.webp?rev=2)
 
 ## What you can do
 
@@ -27,11 +27,11 @@ These current captures use the fictional Field Notes library in the native Promt
 
 | Rules and Context | Source with line numbers |
 | --- | --- |
-| ![Ordered shared blocks in folder Properties](screenshots/1.2.0.10/rules-context_light.webp) | ![Synchronized visual Markdown and source pane](screenshots/1.2.0.10/source-pane_light.webp) |
+| ![Ordered shared blocks in folder Properties](screenshots/1.2.0.10/rules-context_light.webp?rev=2) | ![Synchronized visual Markdown and source pane](screenshots/1.2.0.10/source-pane_light.webp?rev=2) |
 
 | Prompt library | Assembly sources |
 | --- | --- |
-| ![Library filtered by the trail tag](screenshots/1.2.0.10/prompt-library_light.webp) | ![Rule, skill, context and active prompt in assembly order](screenshots/1.2.0.10/prompt-assembly_light.webp) |
+| ![Library filtered by the trail tag](screenshots/1.2.0.10/prompt-library_light.webp?rev=2) | ![Rule, skill, context and active prompt in assembly order](screenshots/1.2.0.10/prompt-assembly_light.webp?rev=2) |
 
 ## Help, translations, and license
 
