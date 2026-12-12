@@ -23,7 +23,7 @@ Run the [Promtelia Free 1.2.0.10 installer](https://github.com/el-software-solut
 
 ## Screenshots
 
-These current captures use the fictional Field Notes library in the native Promtelia 1.2.0.10 interface. The main window is shown in both themes; other scenes show the light interface.
+These current captures use the fictional Field Notes library in the native Promtelia 1.2.0.10 interface. All eight scenes are shown in both themes. These ShareX captures exclude the mouse cursor; the full-size WebP files preserve every pixel of the original PNGs.
 
 | Rules and Context | Source with line numbers |
 | --- | --- |
