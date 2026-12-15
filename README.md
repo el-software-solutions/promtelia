@@ -2,7 +2,7 @@
 
 Promtelia is a native Windows Markdown editor and a local library for reusable prompts, rules, skills, and project context.
 
-[Download Promtelia 1.2.0.10 for Windows x64](https://github.com/el-software-solutions/promtelia/releases/download/v1.2.0.10/Promtelia-1.2.0.10-Win64-Setup.exe) · [Release notes and checksums](https://github.com/el-software-solutions/promtelia/releases/tag/v1.2.0.10) · [Website](https://promtelia.com/) · [User guide](Help_En.md)
+[Download Promtelia 1.2.0.10 for Windows x64](https://github.com/el-software-solutions/promtelia/releases/download/v1.2.0.10/Promtelia-1.2.0.10-Win64-Setup.exe) · [Release notes and checksums](https://github.com/el-software-solutions/promtelia/releases/tag/v1.2.0.10) · [Website](https://promtelia.com/) · [User guide](Help_En.md) · [YouTube](https://www.youtube.com/@Promtelia)
 
 ![Promtelia 1.2.0.10 visual Markdown editor and local document tree](screenshots/1.2.0.10/markdown-editor_dark.webp?rev=2)
 
