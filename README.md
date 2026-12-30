@@ -2,7 +2,7 @@
 
 Promtelia is a native Windows Markdown editor and a local library for reusable prompts, rules, skills, and project context.
 
-[Download Promtelia 1.2.0.10 for Windows x64](https://github.com/el-software-solutions/promtelia/releases/download/v1.2.0.10/Promtelia-1.2.0.10-Win64-Setup.exe) · [Release notes and checksums](https://github.com/el-software-solutions/promtelia/releases/tag/v1.2.0.10) · [Website](https://promtelia.com/) · [User guide](Help_En.md) · [YouTube](https://www.youtube.com/@Promtelia)
+[Download Promtelia 1.2.0.10 for Windows x64](https://github.com/el-software-solutions/promtelia/releases/download/v1.2.0.10/Promtelia-1.2.0.10-Win64-Setup.exe) · [Microsoft Store](https://apps.microsoft.com/detail/9PNLBGJSG7MP) · [Release notes and checksums](https://github.com/el-software-solutions/promtelia/releases/tag/v1.2.0.10) · [Website](https://promtelia.com/) · [User guide](Help_En.md) · [YouTube](https://www.youtube.com/@Promtelia)
 
 ![Promtelia 1.2.0.10 visual Markdown editor and local document tree](screenshots/1.2.0.10/markdown-editor_dark.webp?rev=2)
 
@@ -17,9 +17,29 @@ Promtelia is a native Windows Markdown editor and a local library for reusable p
 
 ## Install
 
+### Microsoft Store
+
+Install Promtelia from the [Microsoft Store](https://apps.microsoft.com/detail/9PNLBGJSG7MP), or open Windows Terminal and run:
+
+```powershell
+winget install --id 9PNLBGJSG7MP --exact --source msstore
+```
+
+Follow any installation prompts from Windows Package Manager.
+
+### Standalone installer
+
 Run the [Promtelia Free 1.2.0.10 installer](https://github.com/el-software-solutions/promtelia/releases/download/v1.2.0.10/Promtelia-1.2.0.10-Win64-Setup.exe) on Windows 10 or 11 (x64). Setup installs for the current user. Back up an existing library before updating.
 
 **Installer SHA-256:** `09A87F5443872A57234827A6772F10283D19115822DBB094D7399AF144137F06`
+
+### WinGet community repository
+
+The [community manifest for 1.1.0.16](https://github.com/microsoft/winget-pkgs/pull/490434) has been accepted. The [update to 1.2.0.10](https://github.com/microsoft/winget-pkgs/pull/521756) is under review. Once the update is published in the community source, install the standalone edition with:
+
+```powershell
+winget install --id ElSoftwareSolutions.Promtelia --exact --source winget
+```
 
 ## Screenshots
 
