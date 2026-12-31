@@ -23,4 +23,24 @@ Released December 12, 2026. Free for personal and commercial use on Windows 10 a
 - [28 language packs](https://github.com/el-software-solutions/promtelia/releases/download/v1.2.0.10/Promtelia-1.2.0.10-Language-Packs.zip)
 - The installer already includes all language packs and the English user guide.
 
+### Microsoft Store and WinGet
+
+[Get Promtelia from Microsoft Store](https://apps.microsoft.com/detail/9PNLBGJSG7MP) or install it from Windows Terminal:
+
+```powershell
+winget install --id 9PNLBGJSG7MP --exact --source msstore
+```
+
+Promtelia 1.2.0.10 was published in the WinGet community repository on December 31, 2026 ([approved package update](https://github.com/microsoft/winget-pkgs/pull/521756)). Install the standalone edition with:
+
+```powershell
+winget install --id ElSoftwareSolutions.Promtelia --exact --source winget
+```
+
+To upgrade an existing standalone WinGet installation:
+
+```powershell
+winget upgrade --id ElSoftwareSolutions.Promtelia --exact --source winget
+```
+
 [Release walkthrough](https://promtelia.com/release-notes/1-2-0-10/) · [User guide](https://promtelia.com/help/) · [License](https://promtelia.com/eula/)

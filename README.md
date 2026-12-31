@@ -35,10 +35,16 @@ Run the [Promtelia Free 1.2.0.10 installer](https://github.com/el-software-solut
 
 ### WinGet community repository
 
-The [community manifest for 1.1.0.16](https://github.com/microsoft/winget-pkgs/pull/490434) has been accepted. The [update to 1.2.0.10](https://github.com/microsoft/winget-pkgs/pull/521756) is under review. Once the update is published in the community source, install the standalone edition with:
+Promtelia 1.2.0.10 is available in the WinGet community repository ([approved package update](https://github.com/microsoft/winget-pkgs/pull/521756)). Install the standalone edition from Windows Terminal:
 
 ```powershell
 winget install --id ElSoftwareSolutions.Promtelia --exact --source winget
+```
+
+To upgrade an existing standalone WinGet installation:
+
+```powershell
+winget upgrade --id ElSoftwareSolutions.Promtelia --exact --source winget
 ```
 
 ## Screenshots
